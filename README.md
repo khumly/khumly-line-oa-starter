@@ -15,14 +15,11 @@ cd khumly-line-oa-starter
 npm install
 ```
 
-`npm install` fetches the Khumly SDK from Khumly's own package host, which works today:
+`npm install` fetches the Khumly SDK from npm:
 
 ```sh
-npm install https://agent.khumly.com/sdk/khumly-agent-latest.tgz
+npm install @khumly/agent
 ```
-
-Coming to npm: `npm install @khumly/agent`. When it is there you can change the dependency in `package.json` to
-`"@khumly/agent": "^0.1.0"`; the code stays the same.
 
 ## Quick start
 

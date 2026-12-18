@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@khumly/agent": "https://agent.khumly.com/sdk/khumly-agent-latest.tgz"
+    "@khumly/agent": "^0.1.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261203.1",
