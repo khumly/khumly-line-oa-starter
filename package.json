@@ -1,0 +1,19 @@
+{
+  "name": "khumly-example-line-oa-bridge",
+  "private": true,
+  "type": "module",
+  "description": "LINE Official Account to your Khumly agent, as a small edge worker",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@khumly/agent": "https://agent.khumly.com/sdk/khumly-agent-latest.tgz"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.171.0"
+  }
+}

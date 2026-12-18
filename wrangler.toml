@@ -1,0 +1,21 @@
+name = "khumly-line-bridge"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# One Khumly session per LINE user, pending answers, and webhook de-duplication.
+# Create it with: npx wrangler kv namespace create SESSIONS  (then paste the id here)
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# Pushes answers that took longer than the webhook could wait.
+[triggers]
+crons = ["* * * * *"]
+
+# Secrets (never in this file):
+#   npx wrangler secret put KHUMLY_API_KEY
+#   npx wrangler secret put LINE_CHANNEL_SECRET
+#   npx wrangler secret put LINE_CHANNEL_ACCESS_TOKEN
+# Optional plain variable:
+# [vars]
+# KHUMLY_MODEL = "khumly-agent"   # or an id from GET /v1/models, e.g. "khumly-vm1xd"
