@@ -1,0 +1,23 @@
+# Khumly LINE OA starter
+
+> An edge worker (Workers runtime, deployed with `wrangler`) that connects a LINE Official Account to the owner's own
+> Khumly AI agent through the Khumly Agent API, so the agent answers customers in LINE. MIT.
+
+- Install: `git clone https://github.com/khumly/khumly-line-oa-starter.git && cd khumly-line-oa-starter && npm install`
+- Secrets: `KHUMLY_API_KEY` (scopes `chat` and `files`), `LINE_CHANNEL_SECRET`, `LINE_CHANNEL_ACCESS_TOKEN`, stored with `wrangler secret`
+- Features: `X-Line-Signature` checked first; one Khumly session per LINE user for 30 days; photos sent to the agent as images; replies within 25 s, slower answers pushed by a one-minute cron
+- Cost: each answer uses the Khumly account's credits; replies do not count against the LINE plan, push messages do
+- Licence: MIT for this example; the Khumly service, API, models and brand are not open source
+
+## Docs
+
+- [README](https://github.com/khumly/khumly-line-oa-starter/blob/main/README.md)
+- [This example on the docs site](https://agent.khumly.com/docs/examples/line-oa-bridge)
+- [Guide: a LINE OA AI agent that remembers each customer](https://agent.khumly.com/docs/guides/line-oa-ai-agent-memory)
+- [Agent API reference](https://agent.khumly.com/docs/api)
+
+## Related
+
+- [TypeScript SDK](https://github.com/khumly/khumly-js)
+- [More examples](https://github.com/khumly/khumly-examples)
+- [Khumly for developers](https://khumly.com/developers)

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "Khumly LINE OA starter: an AI agent for a LINE Official Account"
+abstract: "An edge worker that connects a LINE Official Account to your own Khumly AI agent through the Khumly Agent API: signature-checked webhooks, one conversation per customer, text and photos, slow answers pushed when ready."
+authors:
+  - name: "Khumly"
+    website: "https://khumly.com"
+    email: "hello@khumly.com"
+license: MIT
+repository-code: "https://github.com/khumly/khumly-line-oa-starter"
+url: "https://agent.khumly.com/docs/examples/line-oa-bridge"
+keywords:
+  - "khumly"
+  - "line official account"
+  - "line messaging api"
+  - "chatbot"
+  - "ai agent"
+  - "agent api"

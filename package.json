@@ -1,6 +1,7 @@
 {
   "name": "khumly-example-line-oa-bridge",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "LINE Official Account to your Khumly agent, as a small edge worker",
   "scripts": {
